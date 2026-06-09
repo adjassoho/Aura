@@ -1,0 +1,6 @@
+{
+  "name": "AURA Connect",
+  "description": "Ultra-accessible contactless business card and contact sharing app.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
